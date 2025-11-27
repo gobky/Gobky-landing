@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>مكتب جوبكي للتجارة والنقل — شحن مصر ⇄ السودان</title>
+  <meta name="description" content="شحن سريع وآمن بين مصر والسودان — شحن جملة وتجزئة، تتبع عبر واتساب، تخليص وتوصيل داخل السودان." />
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+  <style>
+    :root{
+      --main:#0f62fe;
+      --accent:#0ea5a0;
+      --dark:#05204a;
+      --muted:#6b7280;
+      --bg:#f7fbff;
+    }
+    *{box-sizing:border-box;margin:0;padding:0}
+    html,body{height:100%}
+    body{font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;background:var(--bg);color:#0b1b2b;line-height:1.6}
+    a{text-decoration:none}
+    .container{max-width:1100px;margin:20px auto;padding:18px}
+    header{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:20px}
+    .brand{display:flex;align-items:center;gap:12px}
+    .logo img{width:70px;height:70px;border-radius:12px;object-fit:cover;}
+    h1{font-size:24px;color:var(--dark)}
+    p.lead{color:var(--muted);margin-top:6px}
+    .hero{background:white;border-radius:12px;padding:20px;box-shadow:0 8px 20px rgba(11,27,43,0.08);display:grid;grid-template-columns:1fr 350px;gap:20px;align-items:start}
+    .cta{display:flex;gap:10px;margin-top:14px;flex-wrap:wrap}
+    .btn{padding:12px 16px;border-radius:10px;border:0;cursor:pointer;font-weight:700;text-align:center;display:inline-block}
+    .btn-primary{background:var(--main);color:#fff}
+    .btn-ghost{background:transparent;border:2px solid var(--main);color:var(--main)}
+    .card{background:white;padding:16px;border-radius:12px;box-shadow:0 8px 18px rgba(11,27,43,0.06)}
+    .features{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:16px}
+    .feature-icon{font-size:28px;color:var(--main);margin-bottom:6px}
+    .services{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:16px}
+    .service{padding:16px;background:#fff;border-radius:12px;text-align:center;box-shadow:0 4px 12px rgba(11,27,43,0.04);transition:transform 0.2s}
+    .service:hover{transform:translateY(-4px)}
+    .service i{font-size:32px;color:var(--accent);margin-bottom:10px}
+    .testimonials{margin-top:18px}
+    blockquote{background:#f1f7ff;padding:16px;border-radius:12px;font-style:italic}
+    footer{margin-top:30px;text-align:center;color:var(--muted);font-size:14px}
+    form input, form textarea{width:100%;padding:10px;border-radius:8px;border:1px solid #e6eef9;margin-top:8px}
+    .contact-card{display:flex;flex-direction:column;gap:12px}
+    @media (max-width:880px){
+      .hero{grid-template-columns:1fr;}
+      .services{grid-template-columns:repeat(2,1fr)}
+    }
+    @media (max-width:520px){
+      h1{font-size:20px}
+      .services{grid-template-columns:1fr}
+    }
+  </style>
+</head>
+<body>
+<div class="container">
+  <header>
+    <div class="brand">
+      <div class="logo">
+        <img src="logo.png" alt="شعار شركة جوبكي">
+      </div>
+      <div>
+        <h1>شركة جوبكي للتجارة والنقل</h1>
+        <p class="lead">شحن سريع وآمن بين مصر والسودان — جملة وتجزئة</p>
+      </div>
+    </div>
+    <div>
+      <a class="btn btn-primary" href="#contact">أطلب الشحن</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div>
+        <h2>عايز تشحن من مصر للسودان؟ جوبكي معاك خطوة بخطوة</h2>
+        <p class="lead">شحن بري وجوي للتجار والأفراد، متابعة لحظية عبر واتساب وتوصيل لأي ولاية في السودان.</p>
+
+        <div class="card">
+          <h3>خدماتنا المميزة</h3>
+          <div class="features">
+            <div>
+              <div class="feature-icon"><i class="fas fa-truck"></i></div>
+              <strong>شحن يومي</strong>
+              <p class="lead">استلام من القاهرة والإسكندرية وباقي المدن، وشحن يومي.</p>
+            </div>
+            <div>
+              <div class="feature-icon"><i class="fab fa-whatsapp"></i></div>
+              <strong>تتبع واتساب</strong>
+              <p class="lead">تحديثات أول بأول لحظة بلحظة.</p>
+            </div>
+            <div>
+              <div class="feature-icon"><i class="fas fa-boxes"></i></div>
+              <strong>تجميع وتخزين</strong>
+              <p class="lead">نجمع طلباتك ونقلل التكلفة بشحنة واحدة.</p>
+            </div>
+            <div>
+              <div class="feature-icon"><i class="fas fa-shipping-fast"></i></div>
+              <strong>تخليص وتوصيل</strong>
+              <p class="lead">توصيل للباب أو الاستلام من المكتب.</p>
+            </div>
+          </div>
+
+          <div class="cta">
+            <a class="btn btn-primary" href="#contact">كلّمنا في الواتساب</a>
+            <a class="btn btn-ghost" href="#services">شوف خدماتنا</a>
+          </div>
+        </div>
+
+        <div class="testimonials">
+          <h4>آراء الزبائن</h4>
+          <blockquote>"وصلت بضاعتي في الزمن المحدد، والتعامل كان مرتب جداً" — تاجر في الخرطوم</blockquote>
+        </div>
+      </div>
+
+      <aside class="card contact-card">
+        <h3>احسب سعرك بسرعة</h3>
+        <p class="lead">أدخل بيانات الشحنة ونردّ عليك بالسعر خلال دقائق.</p>
+        <form id="quoteForm">
+          <label>اسم المرسل</label>
+          <input type="text" name="name" placeholder="اسمك" required />
+          <label>نوع الشحنة</label>
+          <input type="text" name="type" placeholder="مكملات - أجهزة - ملابس..." required />
+          <label>الوزن/الحجم التقريبي</label>
+          <input type="text" name="weight" placeholder="مثال: 25 كغ او 2 صناديق" required />
+          <label>المدينة داخل السودان</label>
+          <input type="text" name="city" placeholder="الخرطوم، مدني، بورتسودان..." required />
+          <button class="btn btn-primary" type="submit">أطلب عرض سعر</button>
+        </form>
+
+        <div style="margin-top:12px;text-align:center">
+          <p style="font-weight:700">واتساب سريع</p>
+          <a class="btn btn-ghost" href="https://wa.me/01121617782">راسلنا الآن</a>
+        </div>
+      </aside>
+    </section>
+
+    <section id="services" style="margin-top:20px">
+      <h3>خدماتنا</h3>
+      <div class="services">
+        <div class="service"><i class="fas fa-box"></i><h4>شحن جملة</h4><p class="lead">خدمات للتجار بكميات كبيرة مع أسعار خاصة ومتابعة مستمرة.</p></div>
+        <div class="service"><i class="fas fa-parcel"></i><h4>شحن طرود شخصية</h4><p class="lead">شحن طرد واحد أو أكثر — تعبئة آمنة وحماية للبضاعة.</p></div>
+        <div class="service"><i class="fas fa-warehouse"></i><h4>تجميع وتخزين</h4><p class="lead">نجمع طلباتك من محلات مختلفة ونقلّص التكلفة بشحنة واحدة.</p></div>
+      </div>
+    </section>
+
+    <section style="margin-top:20px">
+      <h3>خطوات شغلك معانا</h3>
+      <ol style="margin-top:8px;color:var(--muted)">
+        <li>تكلّمنا في الواتساب أو املأ الفورم.</li>
+        <li>نستلم البضاعة ونغلفها بطريقة آمنة.</li>
+        <li>نرسلها في أول رحلة متاحة.</li>
+        <li>نوفر ليك رقم تتبع وتحديثات لحظية.</li>
+      </ol>
+    </section>
+
+    <section style="margin-top:20px">
+      <h3 id="contact">تواصل معانا</h3>
+      <p class="lead">أدخل تفاصيلك أو راسلنا مباشرة عبر الواتساب — نحنا جاهزين نساعدك.</p>
+
+      <div class="card" style="display:flex;gap:12px;flex-wrap:wrap">
+        <div style="flex:1;min-width:220px">
+          <h4>مصر — مكتب القاهرة</h4>
+          <p>العنوان: (المريوطية فيصل اللبيني)</p>
+          <p>التليفون: (01121617782)</p>
+        </div>
+        <div style="flex:1;min-width:220px">
+          <h4>»» سودان — مكتب امدرمان</h4>
+          <p>العنوان: (السوق الكبير قندهار)</p>
+          <p>التليفون: (01121617782)</p>
+        </div>
+        <div style="flex:1;min-width:220px">
+          <h4>روابط سريعة</h4>
+          <p><a href="#">فيسبوك</a> · <a href="#">إنستغرام</a></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© <span id="year">2025</span> مكتب جوبكي للتجارة والنقل — شحن آمن بين مصر والسودان</p>
+  </footer>
+</div>
+
+<script>
+  const whatsappNumber = "01121617782";
+  document.getElementById('quoteForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    const name = this.name.value;
+    const type = this.type.value;
+    const weight = this.weight.value;
+    const city = this.city.value;
+    const msg = `السلام عليكم، دا عرض سعر لشحنة:\nاسم المرسل: ${name}\nنوع الشحنة: ${type}\nالوزن/الحجم: ${weight}\nالمدينة: ${city}`;
+    const url = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(msg)}`;
+    window.open(url,'_blank');
+    this.reset();
+  });
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
